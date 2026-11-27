@@ -45,6 +45,16 @@ a{color:var(--p)}
 .news-all{display:block;width:max-content;margin:18px auto 0;text-decoration:none;font-weight:900;color:var(--p);border-bottom:2px solid var(--g)}
 
 @media(max-width:700px){.actions,.grid,.news-grid{grid-template-columns:1fr}}
+
+.holiday-bonus{position:relative;overflow:hidden;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin:8px 0 26px;padding:25px 28px;border:1px solid #e2c36d;border-radius:20px;background:linear-gradient(120deg,#35106f,#572189);color:#fff;box-shadow:0 12px 30px rgba(53,16,111,.14)}
+.holiday-bonus::after{content:"✦";position:absolute;right:18px;top:-35px;font-size:150px;color:rgba(240,207,117,.10);pointer-events:none}
+.holiday-gift{font-size:2.8rem;line-height:1}
+.holiday-kicker{display:block;color:#f7dc91;font-size:.76rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+.holiday-bonus h2{position:relative;margin:3px 0 4px;font-size:clamp(1.65rem,4vw,2.1rem);line-height:1.2;color:#fff}
+.holiday-bonus p{position:relative;margin:0 0 10px;color:#f0e8fa}
+.holiday-offer{position:relative;display:inline-block;padding:8px 14px;background:#f4d579;color:#32105e;border-radius:10px;font-weight:900;font-size:clamp(1rem,2.8vw,1.2rem)}
+.holiday-terms{position:relative;display:block;margin-top:9px;font-size:.8rem;color:#eee3f8}
+@media(max-width:480px){.holiday-bonus{padding:22px 19px;gap:12px;grid-template-columns:1fr}.holiday-gift{font-size:2rem}}
 </style>
 </head>
 <body><div class="wrap">
@@ -55,6 +65,18 @@ a{color:var(--p)}
 <div class="pill">Private Pricing Access</div>
 <p class="intro">Research information, private pricing, and simple ways to get in touch.</p>
 </header>
+
+<section class="holiday-bonus" aria-labelledby="holidayBonusTitle">
+<div class="holiday-gift" aria-hidden="true">🎁</div>
+<div>
+<span class="holiday-kicker">A little holiday thank-you · Now through December 31</span>
+<h2 id="holidayBonusTitle">Holiday Bonus!</h2>
+<p>Thanks for all the support. Here’s a little something to celebrate the season!</p>
+<div class="holiday-offer">10% off all orders over $100</div>
+<small class="holiday-terms">Qualifying order subtotal must exceed $100 before discount, excluding shipping. Discount applies to products only.</small>
+</div>
+</section>
+
 <div class="actions">
 <a class="btn primary" href="pricing.html">View Private Pricing</a>
 <a class="btn secondary" href="catalog.html">Explore the Research Guide</a>
