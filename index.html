@@ -56,7 +56,7 @@ a{color:var(--p)}
 .holiday-terms{position:relative;display:block;margin-top:9px;font-size:.8rem;color:#eee3f8}
 @media(max-width:480px){.holiday-bonus{padding:22px 19px;gap:12px;grid-template-columns:1fr}.holiday-gift{font-size:2rem}}
 </style>
-</head>
+<style>.actions{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.actions .btn{padding:13px 10px;font-size:.94rem;line-height:1.3}.holiday-strip{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;margin:4px 0 22px;border:1px solid #dfc474;border-radius:14px;background:linear-gradient(115deg,#fffaf0,#f5effb);color:#35106f}.holiday-strip[hidden]{display:none}.holiday-strip strong{display:block;font-size:1rem}.holiday-strip small{display:block;color:#686779;font-size:.8rem;margin-top:3px}.holiday-strip a{flex-shrink:0;background:#35106f;color:white;text-decoration:none;font-weight:800;border-radius:9px;padding:9px 12px;font-size:.86rem}@media(max-width:700px){.actions{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.actions .btn{padding:12px 6px;font-size:.8rem}.news-grid{grid-template-columns:1fr}}@media(max-width:480px){.holiday-strip{align-items:flex-start;flex-direction:column;gap:10px}}</style></head>
 <body><div class="wrap">
 <header>
 <img class="logo" src="zday_logo.png" alt="Z Day logo">
@@ -66,16 +66,7 @@ a{color:var(--p)}
 <p class="intro">Research information, private pricing, and simple ways to get in touch.</p>
 </header>
 
-<section class="holiday-bonus" aria-labelledby="holidayBonusTitle">
-<div class="holiday-gift" aria-hidden="true">🎁</div>
-<div>
-<span class="holiday-kicker">A little holiday thank-you · Now through December 31</span>
-<h2 id="holidayBonusTitle">Holiday Bonus!</h2>
-<p>Thanks for all the support. Here’s a little something to celebrate the season!</p>
-<div class="holiday-offer">10% off all orders of $100 or more</div>
-<small class="holiday-terms">Qualifying order subtotal must be $100 or more before discount, excluding shipping. Discount applies to products only.</small>
-</div>
-</section>
+<section class="holiday-strip" aria-label="Holiday bonus"><div><strong>🎁 Holiday Bonus · 10% off orders of $100 or more</strong><small>Thanks for all the support! Now through December 31. Excludes shipping.</small></div><a href="pricing.html">View pricing →</a></section>
 
 <div class="actions">
 <a class="btn primary" href="pricing.html">View Private Pricing</a>
@@ -112,4 +103,4 @@ a{color:var(--p)}
 <p><b>Phone:</b> <a href="tel:9793135090">(979) 313-5090</a></p>
 </section>
 <footer><b>Z Day Research Products</b><br>Quality • Value • Service</footer>
-</div></body></html>
+</div><script>if(new Date()>=new Date('2027-01-01T00:00:00-06:00')) document.querySelector('.holiday-strip').hidden=true;</script></body></html>
